@@ -213,7 +213,7 @@ var T = {
     alt1: "Uñas con flores blancas y detalles dorados", alt2: "Uñas francesas con flores amarillas", alt3: "Uñas azules con flores", alt4: "Uñas largas con diseño verde y rosa",
     priv: "Política de privacidad", pais: "Colombia · Eli Nails", pronto: "Pronto",
     wa: "Hola Eli, vi tus diseños en Pinterest y quiero agendar una cita",
-    wat: "Agenda tu cita", wad: "Escríbeme por WhatsApp", cur: "Quiero un curso", curd: "Avísame cuando haya cursos", wac: "Hola Eli, quiero un curso", pint: "Catálogo Pinterest", pind: "Ideas de uñas para cada ocasión"
+    wat: "Agenda tu cita", wad: "Escríbeme por WhatsApp", cur: "Quiero un curso", curd: "Avísame cuando haya cursos", calc: "Calculadora de precios gratis", calcd: "Calcula cuánto cobrar por tus uñas", wac: "Hola Eli, quiero un curso", pint: "Catálogo Pinterest", pind: "Ideas de uñas para cada ocasión"
   },
   en: {
     r1: "Master acrylic educator", r2: "Semi-permanent gel", r3: "Polygel", r4: "Builder gel", r5: "Colombian soft",
@@ -223,7 +223,7 @@ var T = {
     alt1: "Nails with white flowers and gold details", alt2: "French nails with yellow flowers", alt3: "Blue nails with flowers", alt4: "Long nails with a green and pink design",
     priv: "Privacy policy", pais: "Colombia · Eli Nails", pronto: "Soon",
     wa: "Hi Eli, I saw your designs on Pinterest and I would like to book an appointment",
-    wat: "Contact me", wad: "Message me on WhatsApp", cur: "I want a course", curd: "Let me know when courses open", wac: "Hi Eli, I want a course", pint: "Pinterest catalog", pind: "Nail ideas for every occasion"
+    wat: "Contact me", wad: "Message me on WhatsApp", cur: "I want a course", curd: "Let me know when courses open", calc: "Free pricing calculator", calcd: "Work out how much to charge for your nails", wac: "Hi Eli, I want a course", pint: "Pinterest catalog", pind: "Nail ideas for every occasion"
   },
   pt: {
     r1: "Mestre educadora de acrílico", r2: "Semipermanente", r3: "Polygel", r4: "Builder gel", r5: "Soft colombiana",
@@ -233,19 +233,19 @@ var T = {
     alt1: "Unhas com flores brancas e detalhes dourados", alt2: "Unhas francesinha com flores amarelas", alt3: "Unhas azuis com flores", alt4: "Unhas longas com design verde e rosa",
     priv: "Política de privacidade", pais: "Colômbia · Eli Nails", pronto: "Em breve",
     wa: "Olá Eli, vi seus designs no Pinterest e quero agendar um horário",
-    wat: "Entre em contato", wad: "Fale comigo pelo WhatsApp", cur: "Quero um curso", curd: "Me avise quando houver cursos", wac: "Olá Eli, quero um curso", pint: "Catálogo no Pinterest", pind: "Ideias de unhas para cada ocasião"
+    wat: "Entre em contato", wad: "Fale comigo pelo WhatsApp", cur: "Quero um curso", curd: "Me avise quando houver cursos", calc: "Calculadora de preços grátis", calcd: "Calcule quanto cobrar pelas suas unhas", wac: "Olá Eli, quero um curso", pint: "Catálogo no Pinterest", pind: "Ideias de unhas para cada ocasião"
   }
 };
 var LINKS = [
   { id: "whatsapp",  tit: "wat",  det: "wad", url: "https://wa.me/573232807245", principal: true },
-  { id: "curso",     tit: "cur",  det: "curd", url: "https://wa.me/573232807245", msg: "wac" },
+  { id: "curso",     tit: "cur",  det: "curd", url: "https://wa.me/573232807245", msg: "wac" }, { id: "calculadora", tit: "calc", det: "calcd", url: "https://calcula.agendamady.com" },
   { id: "instagram", titulo: "Instagram", detalle: "@eli_nailscol", url: "https://instagram.com/eli_nailscol" },
   { id: "tiktok",    titulo: "TikTok", detalle: "@eliospino", url: "https://www.tiktok.com/@eliospino" },
   { id: "pinterest", tit: "pint", det: "pind", url: "https://www.pinterest.com/elinailscol/" },
   { id: "facebook",  titulo: "Facebook", detalle: "Eli Nails Colombia", url: "https://www.facebook.com/share/1LJYNiqsEo/" },
   { id: "youtube",   titulo: "YouTube", detalle: "@Elinails_Col", url: "https://www.youtube.com/@Elinails_Col" }
 ];
-var ICONOS = {
+var ICONOS = { calculadora: '<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 18h.01M12 18h.01M16 18h.01"/>',
   curso: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.2V16c0 1.4 2.7 3 6 3s6-1.6 6-3v-4.8"/><path d="M22 9v6"/>',
   whatsapp: '<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9.2 8.4c0 3.4 2.9 6.4 6.4 6.4l1-1.5-2-1-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-1-2z"/>',
   instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
